@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Xt as o,cs as r}from"./B4JytmNR.js";import{t}from"./CKMM2srx.js";var n=null;function s(){return n??=function(){const{token_logo_url:n}=r(),s=o=>`${n}chain/${o}.png`;return{logoUrl:s,colorOf:r=>o(r)||t(s(r))}}(),n}export{s as t};
