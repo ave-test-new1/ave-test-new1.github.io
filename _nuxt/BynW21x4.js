@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+function e(){return globalThis.crypto?.randomUUID?.()||`${Date.now()}-${Math.random().toString(16).slice(2)}`}function t(t){return`${t}-${e()}`.slice(0,64)}export{e as n,t};
